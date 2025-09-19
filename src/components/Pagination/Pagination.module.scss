@@ -1,0 +1,38 @@
+.root  {
+  display: flex;
+  justify-content: center;
+
+  li {
+    display: inline-block;
+  }
+
+  a {
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+    width: 50px;
+    height: 50px;
+
+    color: #fe5f1e;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    margin-right: 10px;
+
+    padding: 10px;
+    border: 1px solid #fe5f1e;
+    border-radius: 50px;
+
+    &:hover {
+      color: #fff;
+      background-color: #fe5f1e;
+      opacity: 0.9;
+    }
+  }
+
+  :global {
+  }
+
+  :global {
+  }
+}
