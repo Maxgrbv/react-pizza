@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkreact_pizza=self.webpackChunkreact_pizza||[]).push([[810],{150:(e,a,c)=>{c.r(a),c.d(a,{default:()=>t});c(43);var r=c(171),s=c(579);const t=function(){return(0,s.jsx)("div",{children:(0,s.jsx)(r.T6,{})})}}}]);
+//# sourceMappingURL=NotFound.4fbc8a69.chunk.js.map

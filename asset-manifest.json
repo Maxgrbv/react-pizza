@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/react-pizza/static/css/main.d882d2cc.css",
+    "main.js": "/react-pizza/static/js/main.6e373a67.js",
+    "Cart.js": "/react-pizza/static/js/Cart.c6b088fe.chunk.js",
+    "PizzaFullpage.js": "/react-pizza/static/js/PizzaFullpage.ccd831d4.chunk.js",
+    "NotFound.js": "/react-pizza/static/js/NotFound.4fbc8a69.chunk.js",
+    "static/media/empty-cart.png": "/react-pizza/static/media/empty-cart.db905d1f4b063162f25b.png",
+    "static/media/pizza-logo.svg": "/react-pizza/static/media/pizza-logo.ba850e74b1991e0a0d9b42354798032e.svg",
+    "index.html": "/react-pizza/index.html",
+    "main.d882d2cc.css.map": "/react-pizza/static/css/main.d882d2cc.css.map",
+    "main.6e373a67.js.map": "/react-pizza/static/js/main.6e373a67.js.map",
+    "Cart.c6b088fe.chunk.js.map": "/react-pizza/static/js/Cart.c6b088fe.chunk.js.map",
+    "PizzaFullpage.ccd831d4.chunk.js.map": "/react-pizza/static/js/PizzaFullpage.ccd831d4.chunk.js.map",
+    "NotFound.4fbc8a69.chunk.js.map": "/react-pizza/static/js/NotFound.4fbc8a69.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d882d2cc.css",
+    "static/js/main.6e373a67.js"
+  ]
+}
